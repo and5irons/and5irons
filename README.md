@@ -8,7 +8,7 @@ backend leggeri su Firebase e Supabase. Nel tempo libero scrivo romanzi e sperim
 | | |
 |---|---|
 | **Una instante prima** | Romanzo sui ricordi, calcio e le seconde opportunità. Su Amazon: [ebook Kindle](https://www.amazon.it/dp/B0HSF5RWWV) |
-| **Una vita per una vita** | Thriller con un paradosso temporale: un uomo scopre di essere stato, per tutto il tempo, il proprio antagonista. Su Amazon: [cartaceo](https://www.amazon.it/dp/B08ZW55V4M) |
+| **Una vita per una vita** | Thriller, avventura. Su Amazon: [cartaceo](https://www.amazon.it/dp/B08ZW55V4M) |
 
 ### Strumenti
 
